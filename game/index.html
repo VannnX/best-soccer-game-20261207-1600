@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>TARKAM — Sepak Bola Kampung</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #241640; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  #test-results { position: absolute; left: -9999px; top: 0; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="TARKAM Sepak Bola Kampung: gerakkan pemain dengan WASD atau panah, Spasi untuk oper, X untuk tembak"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<pre id="test-results"></pre>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
